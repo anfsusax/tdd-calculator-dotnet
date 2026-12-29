@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TddCalculator.Tests/TddCalculator.Tests.csproj" />
+  <Project Path="TddCalculator/TddCalculator.csproj" />
+</Solution>
